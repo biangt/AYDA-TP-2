@@ -1,0 +1,6 @@
+Archivo: resumen_algoritmos.txt
+Patrón: "hamburguesa"
+Apariciones: 0
+Comparaciones: 3084890
+Tiempo total: 18,992 ms
+Posiciones (índice base 0):
